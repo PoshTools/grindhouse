@@ -61,3 +61,7 @@ Both fonts are also embedded in `grindhouse.html`.
 
 - **Anton**: Copyright 2020 The Anton Project Authors (https://github.com/googlefonts/AntonFont.git). [SIL Open Font License 1.1](fonts/Anton-LICENSE.txt).
 - **Special Elite**: Copyright (c) 2010 by Brian J. Bonislawsky DBA Astigmatic (AOETI). [Apache License 2.0](fonts/SpecialElite-LICENSE.txt).
+
+## License
+
+The game is released under the [MIT License](LICENSE). The fonts keep their own licenses, listed above.
